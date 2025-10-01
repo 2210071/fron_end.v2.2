@@ -1,0 +1,1 @@
+import{x as o}from"./chunk-43DTGOPX.js";import"./chunk-M7DXXJSI.js";import"./chunk-22BQ6ZV2.js";import"./chunk-7IEYP7QU.js";import"./chunk-P2VZOJAX.js";var n=[{path:"login",component:o},{path:"",redirectTo:"login",pathMatch:"full"}];export{n as authRoutes};
